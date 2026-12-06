@@ -25,6 +25,7 @@ import Threejs from '../utils/threejs.vue';
       padding-top: 0;
       padding-bottom: 2em;
       background-color: var(--noirBalise);
+      width: 100%;
 }
 
 h2{
